@@ -42,7 +42,7 @@ export const addBook = async (req, res, next) => {
 export const getAllBooks = async (req, res, next) => {
     try {
         const page = req.query.page || 1;
-        const limit = req.query.limit || 3;
+        const limit = req.query.limit || 5;
         const skip = (page - 1) * limit;
 
         const totalBooks = await Book.countDocuments();
